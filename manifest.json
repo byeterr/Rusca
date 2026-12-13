@@ -1,0 +1,39 @@
+{
+  "id": "./index.html",
+  "name": "Rusça A2→B1 Fiil ve Dilbilgisi Akademisi",
+  "short_name": "Rusça A2→B1",
+  "description": "758 Rusça fiil, 5 aşamalı öğretim sistemi, kapsamlı dilbilgisi ve çekim eğitimi ile A2'den B1 seviyesine geçiş uygulaması.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16191e",
+  "theme_color": "#16191e",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

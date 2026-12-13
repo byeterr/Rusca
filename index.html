@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#16191e" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Rusça A2→B1" />
+  <title>Rusça A2→B1 Fiil ve Dilbilgisi Akademisi</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="./icons/icon-512.png" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-badge">РУ</span>
+        <div>
+          <h1 class="brand-title">Rusça A2→B1</h1>
+          <span class="brand-sub" id="header-group-label">Grup 1 / 76</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span class="status-pill" id="offline-pill" title="Çevrimdışı Durum">Çevrimiçi</span>
+        <button class="icon-btn" id="btn-grammar-ref" title="İsim Hâlleri ve Dilbilgisi Rehberi" aria-label="Dilbilgisi Rehberi">📖</button>
+        <button class="icon-btn" id="btn-settings" title="Yedekleme ve Hedef Ayarları" aria-label="Ayarlar">⚙️</button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Viewport -->
+    <main class="main-content" id="main-content">
+      <!-- Views rendered dynamically by app.js -->
+      <div class="loading-box" id="loading-box">
+        <div class="spinner"></div>
+        <p>758 Rusça fiil ve çekim verisi yükleniyor...</p>
+      </div>
+    </main>
+
+    <!-- Bottom Tab Navigation (iPhone Thumb-Friendly) -->
+    <nav class="bottom-nav" aria-label="Çalışma Modları">
+      <button class="nav-item active" data-tab="home">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">Ana Ekran</span>
+      </button>
+      <button class="nav-item" data-tab="lesson">
+        <span class="nav-icon">🎓</span>
+        <span class="nav-label">Ders</span>
+      </button>
+      <button class="nav-item" data-tab="cards">
+        <span class="nav-icon">🗂️</span>
+        <span class="nav-label">Kartlar</span>
+      </button>
+      <button class="nav-item" data-tab="write">
+        <span class="nav-icon">✍️</span>
+        <span class="nav-label">Yazma</span>
+      </button>
+      <button class="nav-item" data-tab="test">
+        <span class="nav-icon">📝</span>
+        <span class="nav-label">Test</span>
+      </button>
+      <button class="nav-item" data-tab="review">
+        <span class="nav-icon">🔁</span>
+        <span class="nav-label">Tekrar</span>
+        <span class="nav-badge hidden" id="review-badge">0</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Modal Container -->
+  <div class="modal-backdrop hidden" id="modal-backdrop">
+    <div class="modal-sheet" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h2 id="modal-title">Başlık</h2>
+        <button class="icon-btn" id="modal-close" aria-label="Kapat">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
